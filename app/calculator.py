@@ -1,3 +1,3 @@
 def add(a: int, b: int) -> int:
-    # BUG for demo: wrong implementation
+    # Deliberate bug for demo
     return a + b + 1
