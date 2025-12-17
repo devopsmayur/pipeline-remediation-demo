@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+
+language: "en-US"
+
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  request_changes_workflow: true       # auto-approve after issues + checks are resolved
+  review_status: true
+
+  auto_review:
+    enabled: true                      # run on every PR
+    auto_incremental_review: true
+
+  tools:
+    github-checks:
+      enabled: true
+      timeout_ms: 180000               # wait up to ~3 minutes for CI checks
+
+chat:
+  auto_reply: true
